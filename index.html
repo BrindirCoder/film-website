@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Movie/Anime Dashboard - MyFlix</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-mode">
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">MyFlix 🎬</div>
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Search movies or anime...">
+        </div>
+        <button id="theme-toggle" class="theme-toggle">
+            <span class="theme-icon">🌙</span>
+        </button>
+    </nav>
+
+    <!-- Featured Section -->
+    <section class="featured-section">
+        <h2 class="section-title">Featured</h2>
+        <div class="carousel-container">
+            <div class="carousel">
+                <button class="carousel-btn prev-btn">&#10094;</button>
+                <div class="carousel-track">
+                    <!-- Featured items will be dynamically added here -->
+                </div>
+                <button class="carousel-btn next-btn">&#10095;</button>
+            </div>
+            <div class="carousel-indicators">
+                <!-- Indicators will be dynamically added here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Filter Buttons -->
+    <section class="filter-section">
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="action">Action</button>
+            <button class="filter-btn" data-filter="comedy">Comedy</button>
+            <button class="filter-btn" data-filter="anime">Anime</button>
+            <button class="filter-btn" data-filter="drama">Drama</button>
+        </div>
+    </section>
+
+    <!-- Movie/Anime Grid -->
+    <section class="content-section">
+        <h2 class="section-title">Browse Movies & Anime</h2>
+        <div class="movie-grid">
+            <!-- Movie cards will be dynamically added here -->
+        </div>
+    </section>
+
+    <!-- Movie Details Modal -->
+    <div id="movie-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <div class="modal-poster">
+                    <!-- Poster will be dynamically added here -->
+                </div>
+                <div class="modal-details">
+                    <h2 class="modal-title"></h2>
+                    <div class="modal-meta">
+                        <span class="modal-year"></span>
+                        <span class="modal-rating"></span>
+                        <span class="modal-genre"></span>
+                    </div>
+                    <p class="modal-description"></p>
+                    <div class="modal-trailer">
+                        <h3>Trailer</h3>
+                        <div class="trailer-container">
+                            <!-- YouTube trailer will be embedded here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
